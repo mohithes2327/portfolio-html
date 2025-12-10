@@ -1,0 +1,17 @@
+h1{
+    margin-bottom: 20px;
+    margin-top: 20px;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+*{
+    background-color: darkseagreen;
+}
+
+.image {
+    display: block;
+    margin: 0 auto;
+    size: 300px;
+    height: auto;
+}
